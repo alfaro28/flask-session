@@ -1,3 +1,11 @@
+Unreleased
+----------
+
+Added
+~~~~~~~
+-   Add Valkey session interface using the ``valkey-py`` client, configured with ``SESSION_TYPE = "valkey"`` and ``SESSION_VALKEY`` (`#280 <https://github.com/pallets-eco/flask-session/issues/280>`_).
+
+
 0.8.0 - 2024-03-26
 ------------------
 

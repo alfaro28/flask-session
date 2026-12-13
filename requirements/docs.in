@@ -4,6 +4,7 @@ sphinx-favicon
 
 # Install clients
 redis
+valkey
 cachelib
 pymongo
 flask_sqlalchemy

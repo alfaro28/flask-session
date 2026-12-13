@@ -12,6 +12,7 @@ pytest-cov
 
 # Requirements for interfaces
 redis
+valkey
 pymemcache
 Flask-SQLAlchemy
 pymongo
